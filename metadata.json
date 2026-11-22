@@ -1,0 +1,6 @@
+{
+  "name": "Stratos AI",
+  "description": "Coffre-fort gaming de codes de triche et codes cadeaux pour jeux vidéo populaires avec filtres par plateforme, copie rapide et favoris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
