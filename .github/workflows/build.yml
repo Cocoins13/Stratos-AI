@@ -22,7 +22,7 @@ jobs:
           if [ -d "gradlel" ]; then mv gradlel gradle; fi
           find app/src/main/res -name "temp.txt" -delete
           echo "RAWG_API_KEY=1b55345f4038448cbe3f09a98aebed20" > .env.example
-          echo "GEMINI_API_KEY=" >> .env.example
+          echo 'GEMINI_API_KEY="AIzaSyDummyKey123456789"' >> .env.example 
           keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 
       - name: Setup Gradle
